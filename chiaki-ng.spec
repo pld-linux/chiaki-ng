@@ -4,13 +4,12 @@
 #
 Summary:	PlayStation Remote Play for Everyone
 Name:		chiaki-ng
-Version:	1.10.0
-Release:	7
+Version:	1.10.1
+Release:	1
 License:	AGPL v3
 Group:		X11/Applications/Networking
 Source0:	https://github.com/streetpea/chiaki-ng/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	ff577d46e0dab16da0a1d94e16ca2e69
-Patch0:		ffmpeg9.patch
+# Source0-md5:	447cda9857fc404d5db40833d334ffb5
 URL:		https://streetpea.github.io/chiaki-ng/
 BuildRequires:	Qt6Concurrent-devel
 BuildRequires:	Qt6Core-devel
@@ -52,7 +51,6 @@ Entertainment LLC.
 
 %prep
 %setup -q
-%patch -P0 -p1
 
 %build
 mkdir -p build
