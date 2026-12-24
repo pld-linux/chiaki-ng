@@ -5,12 +5,12 @@
 Summary:	PlayStation Remote Play for Everyone
 Name:		chiaki-ng
 Version:	1.10.1
-Release:	3
+Release:	4
 License:	AGPL v3
 Group:		X11/Applications/Networking
 Source0:	https://github.com/streetpea/chiaki-ng/archive/v%{version}/%{name}-%{version}.tar.gz
 # Source0-md5:	447cda9857fc404d5db40833d334ffb5
-Patch0:		xfce-screensaver.patch
+Patch0:		screensaver-dbus-detect.patch
 URL:		https://streetpea.github.io/chiaki-ng/
 BuildRequires:	Qt6Concurrent-devel
 BuildRequires:	Qt6Core-devel
